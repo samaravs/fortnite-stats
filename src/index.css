@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fortnite-blue: #31a6ff;
+  --color-fortnite-purple: #8a2be2;
+  --color-fortnite-yellow: #f4f01a;
+  --color-fortnite-dark: #121214;
+}
+
+@layer base {
+  body {
+    background-color: #0c0c0e;
+    color: white;
+    font-family: sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  /* Estilo Glassmorphism Base */
+  .glass {
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .glass-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border-radius: 1rem;
+  }
+
+  .text-glow-blue {
+    text-shadow: 0 0 15px rgba(49, 166, 255, 0.5);
+  }
+
+  .text-glow-purple {
+    text-shadow: 0 0 15px rgba(138, 43, 226, 0.5);
+  }
+
+  .text-glow-yellow {
+    text-shadow: 0 0 15px rgba(244, 240, 26, 0.5);
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+}
