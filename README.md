@@ -61,6 +61,8 @@ Um dashboard premium para jogadores de Fortnite, desenvolvido para consulta ráp
 
 O projeto é implantado automaticamente via **GitHub Actions** toda vez que há um push para a branch `main`. O roteamento utiliza `HashRouter` para garantir 100% de compatibilidade com servidores estáticos.
 
+🔗 **Acesse o projeto online:** [https://samaravs.github.io/fortnite-stats/](https://samaravs.github.io/fortnite-stats/)
+
 ---
 
 Desenvolvido por [Samara](https://github.com/samaravs).
